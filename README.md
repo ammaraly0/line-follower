@@ -37,3 +37,9 @@ A small car that follows a black line on the ground. It uses 3 IR sensors at the
             - If your sensors read HIGH on black instead of LOW, flip the check in `onLine()`.
            
             - 
+
+
+## Photos
+![car](IMG_20251210_211343_958.webp)
+![car](20251211061213309.jpg)
+![car](IMG_20251209_144706_966.webp)
